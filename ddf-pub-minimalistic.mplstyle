@@ -1,0 +1,35 @@
+# Lines and Edges
+axes.linewidth: 1.5
+axes.spines.top: False
+axes.spines.right: False
+axes.edgecolor: black
+lines.linewidth: 2.0
+lines.color: black
+
+# Ticks
+xtick.major.size: 5
+ytick.major.size: 5
+xtick.direction: in
+ytick.direction: in
+xtick.labelsize: 11
+ytick.labelsize: 11
+
+# Font and Labels
+font.family: serif
+font.serif: Computer Modern Roman, Times New Roman, DejaVu Serif
+font.size: 12
+
+# Axes
+axes.labelsize: 13
+axes.labelpad: 10
+axes.titleweight: bold
+axes.titlesize: 15
+axes.titlepad: 12
+
+# Legend
+legend.frameon: False
+
+# Layout
+figure.figsize: 6, 4.5
+figure.autolayout: True
+figure.facecolor: white

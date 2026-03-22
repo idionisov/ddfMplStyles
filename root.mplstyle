@@ -1,0 +1,59 @@
+# AXES
+axes.prop_cycle: cycler('color', ['0000bb', 'bb0000', '009900', '8c008c', 'a37500', 'bd3e5e', '70704b', '2c8e99'])
+# (1) Blue, (2) Red, (3) Green, (4) Magenta, (5) Orange, (6) Brown, (7) Camouflage, (8) Cyan
+axes.labelsize: medium
+axes.labelweight: bold
+axes.unicode_minus: False
+axes.linewidth: 1.4
+
+# FONTS
+font.family: serif
+font.serif: Merriweather, DejaVu Serif, Computer Modern Roman, serif
+font.size: 16
+mathtext.fontset: custom
+mathtext.default: regular
+
+# FIGURE
+figure.figsize: 8.0, 6.0
+patch.linewidth: 1.6
+# savefig.transparent: True
+
+# TICKS
+xtick.labelsize: small
+ytick.labelsize: small
+xtick.direction: in
+xtick.major.size: 8.0
+xtick.minor.size: 4.0
+xtick.major.pad: 6
+xtick.top: True
+xtick.major.top: True
+xtick.major.bottom: True
+xtick.minor.top: True
+xtick.minor.bottom: True
+xtick.minor.visible: True
+ytick.direction: in
+ytick.major.size: 8.0
+ytick.minor.size: 4.0
+ytick.right: True
+ytick.major.left: True
+ytick.major.right: True
+ytick.minor.left: True
+ytick.minor.right: True
+ytick.minor.visible: True
+
+
+# LEGEND
+legend.fontsize: small
+legend.handlelength: 1.5
+legend.borderpad: 0.5
+legend.frameon: False
+legend.edgecolor: black
+legend.fancybox: False
+
+# GRID
+grid.alpha: 0.8
+grid.linestyle: :
+
+# AXIS
+xaxis.labellocation: right
+yaxis.labellocation: top

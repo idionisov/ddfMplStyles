@@ -1,0 +1,67 @@
+# AXES
+axes.prop_cycle: cycler('marker', ['s', '^', 'o', 'D', 'v', 'p', 'H', 'x']) + cycler('linestyle', ['-', '--', '-.', ':', (0, (3, 5, 1, 5, 1, 5)), (0, (3, 1, 1, 1, 1, 1)), (0, (5, 10)), (5, (10, 3))]) + cycler('color', ['000000', '282828', '323232', '3c3c3c', '000000', '1e1e1e', '323232', '3c3c3c'])
+# (1) Circle, (2) Triangle up, (3) Square, (4) Diamond, (5) Triangle down, (6) Pentagon, (7) Hexagon, (8) x-cross
+axes.labelsize: medium
+axes.unicode_minus: False
+axes.linewidth: 1
+
+
+# FONTS
+font.family: serif
+font.size: 16
+mathtext.fontset: custom
+mathtext.default: regular
+
+
+# FIGURE
+figure.figsize: 8.0, 6.0
+# savefig.transparent: True
+
+
+# TICKS
+xtick.labelsize: small
+ytick.labelsize: small
+xtick.direction: in
+xtick.major.size: 8.0
+xtick.minor.size: 4.0
+xtick.major.pad: 6
+xtick.top: True
+xtick.major.top: True
+xtick.major.bottom: True
+xtick.minor.top: True
+xtick.minor.bottom: True
+xtick.minor.visible: True
+ytick.direction: in
+ytick.major.size: 8.0
+ytick.minor.size: 4.0
+ytick.right: True
+ytick.major.left: True
+ytick.major.right: True
+ytick.minor.left: True
+ytick.minor.right: True
+ytick.minor.visible: True
+
+
+# LEGEND
+legend.fontsize: small
+legend.handlelength: 1.5
+legend.borderpad: 0.5
+legend.frameon: True
+legend.edgecolor: black
+legend.fancybox: False
+
+# GRID
+grid.alpha: 0.8
+grid.linestyle: :
+
+# AXIS
+xaxis.labellocation: center
+yaxis.labellocation: center
+
+# LINE AND MARKER STYLES
+lines.linewidth: 1.5            # Default line width
+lines.markersize: 8             # Larger marker size
+lines.markeredgewidth: 1.5      # Thicker marker outlines
+
+lines.markerfacecolor: white    # White marker
+
